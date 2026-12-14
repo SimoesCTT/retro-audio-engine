@@ -1,3 +1,5 @@
+# NOTE: libvgm-sys/libvgm-rs are excluded: the libvgm source tree they
+# require is not in this repository yet. libgme comes from the system.
 name: Release
 on:
   push:
@@ -10,9 +12,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Install system dependencies
-        run: sudo apt-get update && sudo apt-get install -y cmake clang libclang-dev pkg-config libasound2-dev
+        run: sudo apt-get update && sudo apt-get install -y cmake clang libclang-dev pkg-config libasound2-dev libgme-dev
       - uses: dtolnay/rust-toolchain@stable
-      - run: cargo build --workspace --release --locked
+      - run: cargo build --workspace --exclude libvgm-sys --exclude libvgm-rs --release --locked
       - name: Package tarball
         run: |
           mkdir -p dist

@@ -1,5 +1,5 @@
-# NOTE: libvgm-sys/libvgm-rs are excluded: the libvgm source tree they
-# require is not in this repository yet. libgme comes from the system.
+# libgme comes from the system. libvgm-sys is an empty stub until the
+# libVGM source tree is vendored; its build script warns, not fails.
 name: CI
 on:
   push:
@@ -12,5 +12,5 @@ jobs:
       - name: Install system dependencies
         run: sudo apt-get update && sudo apt-get install -y cmake clang libclang-dev pkg-config libasound2-dev libgme-dev
       - uses: dtolnay/rust-toolchain@stable
-      - run: cargo build --workspace --exclude libvgm-sys --exclude libvgm-rs --locked
-      - run: cargo test --workspace --exclude libvgm-sys --exclude libvgm-rs --locked
+      - run: cargo build --workspace --locked
+      - run: cargo test --workspace --locked

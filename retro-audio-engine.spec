@@ -3,7 +3,7 @@ Version:        0.1.0
 Release:        1%{?dist}
 Summary:        High-performance zero-allocation Rust retro sound-chip emulator workspace
 
-License:        MIT
+License:        LicenseRef-Retro-Audio-Engine-Source-Available-1.0
 URL:            https://github.com/SimoesCTT/retro-audio-workspace
 Source0:        %{name}-%{version}.tar.gz
 Source1:        %{name}-%{version}-vendor.tar.xz
@@ -26,6 +26,11 @@ Requires:       zlib
 A high-performance, zero-allocation Rust audio workspace designed to rescue,
 wrap, and repurpose unmaintained C/C++ retro sound-chip emulation
 libraries (libgme and libVGM) on Fedora Linux.
+
+
+Source-available licence: Linux distributions must obtain the author's
+prior written permission to package or redistribute this software.
+This package is published by the author; see LICENSING.md.
 
 %package tests
 Summary:        Test executables for %{name}
@@ -53,7 +58,7 @@ install -Dpm 0755 $(find target -type f -name full_test -print -quit) %{buildroo
 %files
 %license LICENSE
 %license cargo-vendor.txt
-%doc README.md
+%doc README.md LICENSING.md
 %{_bindir}/retro-play-live
 
 %files tests

@@ -48,5 +48,7 @@ cargo run --bin full_test
 Run the Live Audio Player
 Stream and filter retro music files in real time with CPAL audio output:
 cargo run --bin play_live -- <path-to-file.nsf/.spc> [initial_track] [output_recording.wav]
-License
-MIT License. Authored under the framework of high-performance systems engineering.
+## License
+
+Retro Audio Engine is distributed under the Retro Audio Engine Source-Available Licence 1.0 (`LicenseRef-Retro-Audio-Engine-Source-Available-1.0`). Individuals may use it freely, including on Linux; Linux distributions must obtain the author's prior written permission to package or redistribute it. See `LICENSE` and `LICENSING.md`.
+

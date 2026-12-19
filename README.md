@@ -1,5 +1,11 @@
 # Retro Audio Workspace (Rust & FFI Sound Chip Emulation Engine)
 
+
+<!-- payhip-funnel -->
+> **▶ Get Linux Retro ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/Ozd0K?utm_source=github&utm_medium=readme&utm_campaign=retro-audio-engine) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 A high-performance, zero-allocation Rust audio workspace designed to rescue, wrap, and repurpose unmaintained C/C++ retro sound chip emulation libraries (`libgme` and `libVGM`) from Fedora distribution deprecation.
 
 ---
